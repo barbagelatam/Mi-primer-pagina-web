@@ -1,0 +1,71 @@
+
+h3, .clase2, #claseImportante {
+    color: red;
+    background-color: yellow;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+h1 {
+    color: rgb(89, 50, 44);
+    p{font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h2 {
+    color: rgb(13, 247, 9);
+    font-family: 'Courier New', Courier, monospace;
+}
+h4 {
+    color: rgb(9, 176, 247);
+    font-family: 'Lucida Console', Monaco, monospace;
+}
+
+.clase2 {
+    color: blue; 
+}
+
+
+}
+
+.cajas{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+#caja1, #caja2, #caja3, #caja4, #caja5{
+    width: 200px;
+    background-color: rgb(97, 112, 113);
+    border: 2px solid rgb(98, 22, 22);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+ul,ol{
+    blackground-color: rgb(189, 196, 167);
+}
+
+@media (max-width: 2000px) {
+   body { background-color: rgb(172, 161, 161); }
+
+}
+
+@media (max-width: 575px) {
+   body { background-color: rgb(154, 94, 136); }
+
+}
+
+@media (max-width: 990px) {
+   body { background-color: rgb(232, 239, 167); }
+
+}
+
+
+#claseImportante {
+    color: green; 
+}
